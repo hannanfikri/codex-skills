@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Best Practices"
+  short_description: "Apply maintainable frontend engineering patterns"
+  default_prompt: "Use $frontend-best-practices to review and improve this frontend implementation."
